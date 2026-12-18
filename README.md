@@ -14,6 +14,13 @@
   <img src="https://img.shields.io/badge/Trial-30%20Days%20Free-f59e0b?style=for-the-badge" />
 </p>
 
+
+<p align="center">
+  <a href="https://github.com/Abdullahalnahari/daftar-app/releases/latest">
+    <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%D8%AA%D8%AD%D9%85%D9%8A%D9%84%20%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20APK-%D8%A3%D8%AD%D8%AF%D8%AB%20%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-0f766e?style=for-the-badge&logo=android&logoColor=white" height="44" />
+  </a>
+</p>
+
 </div>
 
 ---
@@ -45,6 +52,12 @@
   - تقرير **أعمار الديون** وتصنيف المتأخرين.
   - تقرير **الأرباح والخسائر** (المبيعات، المشتريات، المرتجعات، المصروفات).
   - **كشف حساب تفصيلي** لكل عميل أو مورد قابل للمشاركة عبر واتساب وSMS.
+
+---
+
+## البوستر الإعلاني للإطلاق
+
+<p align="center"><img src="assets/marketing/social_launch_poster.jpg" alt="بوستر إطلاق تطبيق دفتري" width="65%" /></p>
 
 ---
 
