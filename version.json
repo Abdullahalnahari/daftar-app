@@ -1,7 +1,7 @@
 {
-  "version": "v1.70",
+  "version": "v1.80-pro",
   "code": 37,
-  "release_date": "2026-12-20",
+  "release_date": "2026-12-23",
   "download_url": "https://github.com/Abdullahalnahari/daftar-app/releases/latest",
   "notes": "فحص التحديثات السريع ونظام التفعيل الرقمي ECDSA P-256."
 }
